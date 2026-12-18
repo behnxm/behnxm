@@ -51,7 +51,7 @@
 
   **Frontend & UI**
   <p>
-    <img src="https://ren0va.amaanworks.me/icons?i=vuejs%2Cnuxt%2Cvuetify%2Ctailwindcss%2Chtml5%2Ccss3%2Cvite%2Cfigma%2Cpinia&theme=dark&perline=10" alt="Frontend Stack" />
+    <img src="https://ren0va.amaanworks.me/icons?i=vuejs%2Cnuxt%2Cvuetify%2Ctailwindcss%2Chtml5%2Ccss3%2Cvite%2Cfigma%2Cpinia%2Cangularjs&theme=dark&perline=10" alt="Frontend Stack" />
   </p>
   
   **Databases, DevOps & Infrastructure**
