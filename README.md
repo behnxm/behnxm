@@ -56,7 +56,7 @@
   
   **Databases, DevOps & Infrastructure**
   <p>
-      <img src="https://skillicons.dev/icons?i=postgres,sqlserver,redis,docker,kubernetes,github,githubactions,gitlab,nginx,git,linux,arch,debian&theme=dark" alt="DevOps and Databases" />
+       <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,sqlserver,redis,docker,kubernetes,github,githubactions,gitlab,nginx,git,linux,arch,debian&theme=dark" alt="DevOps and Databases" />
   </p>
 
 </div>
