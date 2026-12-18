@@ -46,12 +46,12 @@
 
   **Backend & Languages**
   <p>
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,py,go&theme=dark" alt="Backend and Languages" />
+    <img src="https://ren0va.amaanworks.me/icons?i=csharp%2Cdotnet%2Ctypescript%2Cjavascript%2Cpython&theme=dark&perline=10" alt="Backend and Languages" />
   </p>
 
   **Frontend & UI**
   <p>
-    <img src="https://skillicons.dev/icons?i=vue,nuxtjs,vuetify,tailwind,html,css,vite,figma&theme=dark" alt="Frontend Stack" />
+    <img src="https://ren0va.amaanworks.me/icons?i=vuejs%2Cnuxt%2Cvuetify%2Ctailwindcss%2Chtml5%2Ccss3%2Cvite%2Cfigma%2Cpinia&theme=dark&perline=10" alt="Frontend Stack" />
   </p>
   
   **Databases, DevOps & Infrastructure**
