@@ -56,7 +56,7 @@
   
   **Databases, DevOps & Infrastructure**
   <p>
-     <img src="https://skillicons.dev/icons?i=postgres,sqlserver,redis,docker,kubernetes,github,githubactions,gitlab,nginx,git,linux,arch,debian&theme=dark" alt="DevOps and Databases" />
+     <img src="https://ren0va.amaanworks.me/icons?i=microsoftsqlserver%2Cpostgresql%2Cmysql%2Credis%2Cdocker%2Ckubernetes%2Cgit%2Cgithub%2Cgitlab%2Cgithubactions%2Cnginx%2Capache%2Clinux%2Carchlinux%2Cdebian&theme=dark&perline=10" alt="DevOps and Databases" />
   </p>
 
 </div>
