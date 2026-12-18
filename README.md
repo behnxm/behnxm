@@ -46,17 +46,17 @@
 
   **Backend & Languages**
   <p>
-    <img src="https://ren0va.amaanworks.me/icons?i=cs,dotnet,ts,js,py,go&theme=dark" alt="Backend and Languages" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,py,go&theme=dark" alt="Backend and Languages" />
   </p>
 
   **Frontend & UI**
   <p>
-    <img src="https://ren0va.amaanworks.me/icons?i=vue,nuxtjs,vuetify,tailwind,html,css,vite,figma&theme=dark" alt="Frontend Stack" />
+    <img src="https://skillicons.dev/icons?i=vue,nuxtjs,vuetify,tailwind,html,css,vite,figma&theme=dark" alt="Frontend Stack" />
   </p>
   
   **Databases, DevOps & Infrastructure**
   <p>
-     <img src="https://ren0va.amaanworks.me/icons?i=postgres,sqlserver,redis,docker,kubernetes,github,githubactions,gitlab,nginx,git,linux,arch,debian&theme=dark" alt="DevOps and Databases" />
+     <img src="https://skillicons.dev/icons?i=postgres,sqlserver,redis,docker,kubernetes,github,githubactions,gitlab,nginx,git,linux,arch,debian&theme=dark" alt="DevOps and Databases" />
   </p>
 
 </div>
