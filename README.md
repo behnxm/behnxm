@@ -33,8 +33,8 @@
 
 ### 🙋🏻 About Me
 
-- 🔭 **Currently working on:** Enterprise web portals, high-performance REST APIs, backend architectures, and modern frontend application.
-- 🏗️ **Architecture & Practices:** Clean Architecture, Domain-Driven Design (DDD), SOLID principles, and automated CI/CD pipelines.
+- 🔭 **Currently working on:** Enterprise applications, web portals, high-performance REST APIs, backend architectures, and modern frontend application.
+- 🏗️ **Architecture & Practices:** Clean Architecture, Domain-Driven Design (DDD), Modular Monolith, SOLID principles, and automated CI/CD pipelines.
 - 🌱 **Exploring:** Cloud-native microservices with **.NET**, container orchestration (Kubernetes) and backend architectures.
 - 💬 **Ask me about:** `C#`, `.NET Core`, `Web APIs`, `Entity Framework Core`, `Software Architectures`, `Design Patterns`, `TypeScript`, `Vue 3`, `Nuxt`, `Nuxt UI` and `Docker`.
 
